@@ -564,7 +564,8 @@ let usuarioJaVotou = localStorage.getItem('cajuNews_JaVotou') === "true";
 //             - criado_em: timestamptz, default: now()
 //   Em seguida vá em Authentication > Policies e habilite "Enable Row Level Security"
 //   e adicione uma policy "Allow public insert and select"
-const SUPABASE_URL ="https://wsbnvpcosdtsamwyxvbq.supabase.co"; const SUPABASE_KEY = "sb_publishable_4XHLkIWM082FyqGTzDGTVA__FDtYJx3";    
+const SUPABASE_URL ="https://wsbnvpcosdtsamwyxvbq.supabase.co"; const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndzYm52cGNvc2R0c2Ftd3l4dmJxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIxOTA0NjcsImV4cCI6MjA5Nzc2NjQ2N30.4-tk0L4inE5uGJ6cLjvCUVQPzpLa14wM7DkGVePH61g
+";    
 const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 
